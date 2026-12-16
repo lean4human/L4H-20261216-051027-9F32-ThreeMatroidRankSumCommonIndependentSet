@@ -1,0 +1,88 @@
+{
+  "clauses": [
+    {
+      "excerpt": "$ k=3 $",
+      "id": "three",
+      "lean_fragment": "M : Fin 3 → Matroid (Fin n)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "case of the above conjecture",
+      "id": "hypothesis",
+      "lean_fragment": "∀ f : Fin n → Fin 3, 2 * l ≤ ∑ i, ((M i).eRk {x | f x = i}).toNat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "case of the above conjecture",
+      "id": "conclusion",
+      "lean_fragment": "∃ X : Set (Fin n), X.ncard = l ∧ ∀ i : Fin k, (M i).Indep X",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-a3ecc1d8f5681e8093465397f74cb4704760e091",
+  "reading": {
+    "en": {
+      "contribution": "The theorem gives a factor of two for three matroids, independently of the general conjecture.",
+      "credit": "Ron Aharoni and Eli Berger proved the three-matroid case in Theorem 7.3 of The intersection of a matroid and a simplicial complex. Aharoni, Berger, Guo and Kotlar explicitly identify that consequence immediately after Conjecture 1.8.",
+      "motivation": "Assign each element to just one covering part containing it. Ranks cannot increase, so the minimum over covers equals the minimum over partitions. By the three-matroid theorem this minimum is at most twice the maximum common independent size. The assumed lower bound therefore gives at least the requested size. Taking a subset yields the exact cardinality.",
+      "statement": "For three matroids on a common finite ground set and any integer $\\ell\\ge0$, if every indexed partition into three possibly empty parts has corresponding rank sum at least $2\\ell$, then there is a common independent set of size $\\ell$.",
+      "title": "Rank sums and common independence in three matroids"
+    },
+    "zh": {
+      "contribution": "三个拟阵的两倍界有独立证明。",
+      "credit": "Ron Aharoni 与 Eli Berger 在《拟阵与单纯复形的交》定理 7.3 中证明了三拟阵情形。Aharoni、Berger、Guo、Kotlar 在猜想 1.8 后明确指出此推论。",
+      "motivation": "每个元素只保留在包含它的一个覆盖部中，秩和不增，故覆盖与分拆的最小秩和相等。三拟阵定理把这一最小值控制在最大公共独立集大小的两倍以内。由题设下界得到所需大小，再删去多余元素。",
+      "statement": "在同一个有限底集上取三个拟阵及任意整数 $\\ell\\ge 0$。若每个允许空部的三部分拆在对应拟阵中的秩和都至少为 $2\\ell$，则存在大小为 $\\ell$ 的公共独立集。",
+      "title": "三个拟阵的秩和与公共独立集"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-051027-9F32-ThreeMatroidRankSumCommonIndependentSet",
+  "review_scope": {
+    "boundary_cases": "The empty set witnesses requested size zero. On an empty ground set no positive size can meet the premise.",
+    "correspondence": {
+      "conclusion": "A set of exactly the given cardinality is independent in each of the three matroids.",
+      "correspondence": "Assign each element to just one covering part containing it. Ranks cannot increase, so the minimum over covers equals the minimum over partitions. By the three-matroid theorem this minimum is at most twice the maximum common independent size. The assumed lower bound therefore gives at least the requested size. Taking a subset yields the exact cardinality.",
+      "definitions": "A function to three indices encodes a partition by its fibers. All ranks on this ground are finite.",
+      "hypotheses": "All three matroids have the same finite ground set. Assign every element to one index, permitting empty fibers. The requested size is a nonnegative integer.",
+      "reviewer": "site-review-lsgxlvJlNwx_ZMcKLuoxrOhunHepkQ30TOXXbIDSyFU",
+      "scope": "This is the unconditional theorem for three matroids cited in the final discussion. The assertion on larger families in that paragraph was historical.",
+      "source_statement": "For three matroids on a common finite ground set and any integer $\\ell\\ge0$, if every indexed partition into three possibly empty parts has corresponding rank sum at least $2\\ell$, then there is a common independent set of size $\\ell$."
+    },
+    "dependencies": "Mathlib matroids and extended ranks on finite sets, finite sums and cardinality.",
+    "domains": "Three finite matroids, possibly with loops.",
+    "nonvacuity": "For three free matroids on two elements every assignment gives sum two and a common independent singleton exists.",
+    "preparer": "site-publication-a3ecc1d8f5681e8093465397f74cb4704760e091",
+    "reviewer": "site-review-lsgxlvJlNwx_ZMcKLuoxrOhunHepkQ30TOXXbIDSyFU",
+    "source_sha256": "6f871fcbd573ab85df72a6c1db9e99f3c4b7f9655acf532b80fad594e3e155e6",
+    "target_digest": "f1cd084e33501fca43c4a671d10ff02cdd9ca6fdd8b2f882b909cb9f690cbedc"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Ron Aharoni",
+      "Eli Berger"
+    ],
+    "locator": "Open Problem Garden, node 382, Discussion, three matroids",
+    "path": "README.md",
+    "prior_credit": "Ron Aharoni and Eli Berger proved the three-matroid case in Theorem 7.3 of The intersection of a matroid and a simplicial complex. Aharoni, Berger, Guo and Kotlar explicitly identify that consequence immediately after Conjecture 1.8.",
+    "revision": "a3ecc1d8f5681e8093465397f74cb4704760e091",
+    "sha256": "6f871fcbd573ab85df72a6c1db9e99f3c4b7f9655acf532b80fad594e3e155e6"
+  },
+  "source_digest": "6f871fcbd573ab85df72a6c1db9e99f3c4b7f9655acf532b80fad594e3e155e6",
+  "sources": {
+    "README.md": {
+      "sha256": "6f871fcbd573ab85df72a6c1db9e99f3c4b7f9655acf532b80fad594e3e155e6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.Matroid.Rank.ENat\nimport Mathlib.Algebra.BigOperators.Group.Finset.Basic\n\ndef common382 {n k : ℕ} (M : Fin k → Matroid (Fin n)) (l : ℕ) : Prop :=\n  ∃ X : Set (Fin n), X.ncard = l ∧ ∀ i : Fin k, (M i).Indep X\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n l : ℕ) (M : Fin 3 → Matroid (Fin n)), (∀ i, (M i).E = Set.univ) →\n    (∀ f : Fin n → Fin 3, 2 * l ≤ ∑ i, ((M i).eRk {x | f x = i}).toNat) →\n    common382 M l",
+    "state": "preparing",
+    "target_digest": "f1cd084e33501fca43c4a671d10ff02cdd9ca6fdd8b2f882b909cb9f690cbedc"
+  },
+  "target_id": "proposition"
+}

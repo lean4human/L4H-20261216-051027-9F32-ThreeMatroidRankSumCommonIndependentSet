@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "底集为空时三个拟阵的秩和恒为零，仅请求零时满足条件。",
+      "clause": "three",
+      "conclusion": "取值族长度固定为三，结论中的公共独立性遍历这三个编号。",
+      "definitions": "以三个元素的有限序数作指标，底集由另一个有限序数给出。",
+      "dependencies": "有限集编号后搬运拟阵保留每个子集的秩和独立关系。",
+      "hypotheses": "要求同一底集，对拟阵相异性与线性表示均没有额外限制。",
+      "nonvacuity": "在二元底集上取三个自由拟阵，请求一时满足全部条件。",
+      "quantifiers": "任意给定大小和任意三个编号拟阵，分别检验公共底集等式。",
+      "scope_and_credit": "网页末段和原论文定理七点三均为三个拟阵的情形。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "常值分配要求每个拟阵全秩至少是请求大小的两倍。",
+      "clause": "hypothesis",
+      "conclusion": "任意分拆的下界也就是最小秩和不低于请求大小的两倍。",
+      "definitions": "纤维两两不交且覆盖底集，允许空纤维，有限秩可转自然数。",
+      "dependencies": "覆盖可缩成分拆且各项秩不增，反向任何分拆本身都是覆盖。",
+      "hypotheses": "三减一等于二，原文的乘数与所给二倍请求大小一致。",
+      "nonvacuity": "三份同一自由拟阵的分拆秩和恒等于底集大小。",
+      "quantifiers": "遍历全体到三个编号的函数，为每一分配同时要求秩和下界。",
+      "scope_and_credit": "该前提从网页首段专门化得到，与所引论文的最小值定义一致。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "请求零时由空集满足，正请求时不能由空集充当见证。",
+      "clause": "conclusion",
+      "conclusion": "合并前提即有一个足够大的公共独立集，可取所需大小。",
+      "definitions": "公共独立谓词展开为准确的自然基数等式及所有逐项独立。",
+      "dependencies": "使用有限最大值存在性、二倍不等式的消去及独立的遗传性。",
+      "hypotheses": "原论文共同独立集最大大小的两倍不小于最小秩和。",
+      "nonvacuity": "二元底集上三个自由拟阵都接受任一单元素见证。",
+      "quantifiers": "先选定一个见证子集再对三编号全称量化独立性。",
+      "scope_and_credit": "证明由论文第七节提供，网页仅引述，三拟阵结论有独立来源。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e1d8e5743b59d4355d7a080f190e9320990c401777921abc0812b81a1aec3ca8",
+  "repository": "lean4human/L4H-20261216-051027-9F32-ThreeMatroidRankSumCommonIndependentSet",
+  "reviewer_operation": "site-review-lsgxlvJlNwx_ZMcKLuoxrOhunHepkQ30TOXXbIDSyFU",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "讨论末段明确说三拟阵情形已由所引论文证明。对照原文第七节定理及前述猜想，展开全部三个编号、有限公共底集、覆盖与分拆的最小秩和、系数二、所求大小和共同独立条件，没有使用一般猜想作为前提。",
+  "source_digest": "6f871fcbd573ab85df72a6c1db9e99f3c4b7f9655acf532b80fad594e3e155e6",
+  "target_id": "proposition"
+}
